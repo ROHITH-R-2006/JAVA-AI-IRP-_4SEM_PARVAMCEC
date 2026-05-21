@@ -1,0 +1,26 @@
+public class Structureofjava
+{
+    public static void main(String[] args)
+    {
+        System.out.println("hi!!");
+    }
+}
+
+
+terminal open - ctrl+ shift+ ~
+
+procedure to run or execute the program:-
+javac filename.java
+java filename
+
+ex:javac HelloWorld.java
+   java HelloWorld
+
+
+Note:-JRE->JVM(Byte code)(Class file will generate)->Output
+
+static-it isa property of class itself (not an obj)
+main-starting point of the program
+ 
+ implicit typecasting(widening)-small to big
+ explicit-big to small

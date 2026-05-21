@@ -1,0 +1,12 @@
+Java is a programming language which supports OOPS concept and it is a strongly typed language with WORA principle.
+It is a platform independent language.
+
+WORS-WRITE ONCE RUN EVERYWHERE
+
+JDK-JAVA DEVELOPMENT KIT(build the application or program by providing the necessary libraries,packages,compiler and tools.[takes the role of JRE+JVM])
+
+JRE-JAVA RUNTIME ENVIRONMENT(run the programs.[takes the role of compiler])
+
+JVM-JAVA VIRTUAL MACHINE(converts java bot to byte code and  is a lowlevel code.[it will take the role of translator])
+
+A database is a organized collection of data stored and accessed elctronically

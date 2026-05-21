@@ -1,0 +1,15 @@
+src/main/java-Backend code
+src/main/webapp-Frontend code
+com/example-package
+Main file-HelloServlet.java
+webapp/WEB-INF/web.xml-Gives Info about Frontend
+pom.xml-Dependency manager
+
+5 stages or methods in servlet:-
+init()-main method
+doService()-decide what to use doGet() or doPost()
+doGet()-to fetch some info from server
+doPost()- to put info to the server
+destroy()-to delete info from the server
+
+api-Application Programming Interface-acts like bridge between frontend and backend ,used for communication between client and server 
